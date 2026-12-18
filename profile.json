@@ -1,0 +1,59 @@
+{
+  "username": "priyansh-sood",
+  "name": "Priyansh Sood",
+  "roles": [
+    "CSE undergraduate @ NIT Hamirpur",
+    "AI / ML learner",
+    "learning by building"
+  ],
+  "chips": [
+    "CSE @ NIT HAMIRPUR",
+    "AI / ML"
+  ],
+  "about": "I'm a Computer Science undergraduate at NIT Hamirpur, exploring machine learning, deep learning, NLP and generative AI. I enjoy learning by building practical projects and strengthening my fundamentals in Python, C++ and software engineering.",
+  "headlines": [
+    "Learning ML & DL by building",
+    "Exploring NLP, LLMs & Agentic AI",
+    "Strengthening Python & C++ fundamentals"
+  ],
+  "now": "Learning PyTorch and exploring transformer-based LLM applications.",
+  "accent": "#d7ff3c",
+  "work_subtitle": "ML experiments & student projects",
+  "links": [],
+  "projects": [
+    {
+      "repo": "next_word_predictor_using_LSTM",
+      "description": "Next-word prediction experiment using tokenized text sequences and an LSTM network.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "cats-vs-dog-classifier-",
+      "description": "CNN-based image classification experiment for distinguishing cats and dogs.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "RNN-Sentiment-Analyzer",
+      "description": "Sentiment classification experiment using recurrent neural networks and movie-review text.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "ecell-nith-homepage-redesign",
+      "description": "Independent homepage redesign concept for E-Cell, NIT Hamirpur."
+    }
+  ],
+  "tools": [
+    "py",
+    "cpp",
+    "pytorch",
+    "tensorflow",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "git",
+    "github",
+    "vscode"
+  ]
+}
