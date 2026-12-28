@@ -9,22 +9,22 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="About me — exploring LLM applications, AI agents, RAG and practical software engineering." />
+  <img src="assets/about.svg?v=20261228" width="100%" alt="About me — exploring LLM applications, AI agents, RAG and practical software engineering." />
 </p>
 
 <p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured projects" />
+  <img src="assets/header-work.svg?v=20261228" width="100%" alt="Featured projects" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/priyansh-sood/ReelForge_AI"><img src="assets/project-1.svg" width="49%" alt="ReelForge AI — an AI-native short-form video creation agent." /></a>
-  <a href="https://github.com/priyansh-sood/nyayalay"><img src="assets/project-2.svg" width="49%" alt="Nyayalay — AI-assisted legal case management with RAG." /></a>
-  <a href="https://github.com/priyansh-sood/quora_duplicate_question_detector"><img src="assets/project-3.svg" width="49%" alt="Quora Duplicate Question Detector — DistilBERT semantic question matching." /></a>
-  <a href="https://github.com/priyansh-sood/next_word_predictor_using_LSTM"><img src="assets/project-4.svg" width="49%" alt="LSTM Next-Word Predictor — next-word prediction with an LSTM network." /></a>
+  <a href="https://github.com/priyansh-sood/ReelForge_AI"><img src="assets/project-1.svg?v=20261228" width="49%" alt="ReelForge AI — an AI-native short-form video creation agent." /></a>
+  <a href="https://github.com/priyansh-sood/nyayalay"><img src="assets/project-2.svg?v=20261228" width="49%" alt="Nyayalay — AI-assisted legal case management with RAG." /></a>
+  <a href="https://github.com/priyansh-sood/quora_duplicate_question_detector"><img src="assets/project-3.svg?v=20261228" width="49%" alt="Quora Duplicate Question Detector — DistilBERT semantic question matching." /></a>
+  <a href="https://github.com/priyansh-sood/next_word_predictor_using_LSTM"><img src="assets/project-4.svg?v=20261228" width="49%" alt="LSTM Next-Word Predictor — next-word prediction with an LSTM network." /></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Technologies and tools: Python, C++, LLM APIs, LangChain, LangGraph, RAG, FastAPI, PyTorch, Git and GitHub." />
+  <img src="assets/tools.svg?v=20261228" width="100%" alt="Technologies and tools: Python, C++, LLM APIs, LangChain, LangGraph, RAG, FastAPI, PyTorch, Git and GitHub." />
 </p>
 
 ### What I'm exploring
