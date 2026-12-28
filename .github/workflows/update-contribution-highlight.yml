@@ -1,0 +1,115 @@
+name: Update contribution highlight
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-highlight:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Find the most active contribution day
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import re
+          import urllib.request
+          from datetime import datetime, timezone
+
+          query = """
+          query {
+            viewer {
+              contributionsCollection {
+                contributionCalendar {
+                  weeks {
+                    contributionDays {
+                      date
+                      contributionCount
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+          payload = json.dumps({"query": query}).encode()
+          request = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=payload,
+              headers={
+                  "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                  "Content-Type": "application/json",
+              },
+          )
+          with urllib.request.urlopen(request) as response:
+              result = json.load(response)
+
+          if result.get("errors"):
+              raise RuntimeError(result["errors"])
+
+          days = [
+              day
+              for week in result["data"]["viewer"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+              for day in week["contributionDays"]
+          ]
+          if not days:
+              raise RuntimeError("GitHub returned no contribution days.")
+
+          best = max(days, key=lambda day: day["contributionCount"])
+          date_label = datetime.strptime(best["date"], "%Y-%m-%d").strftime("%d %b %Y").lstrip("0")
+          count = best["contributionCount"]
+          updated = datetime.now(timezone.utc).strftime("%d %b %Y")
+
+          path = "profile/city-3d.svg"
+          with open(path, encoding="utf-8") as file:
+              svg = file.read()
+
+          svg, date_matches = re.subn(
+              r"best day · [^<]+",
+              f"best day · {date_label}",
+              svg,
+              count=1,
+          )
+          svg, count_matches = re.subn(
+              r">\d+ contributions<",
+              f">{count} contributions<",
+              svg,
+              count=1,
+          )
+          svg = re.sub(
+              r"updated [^<]+</text></svg>$",
+              f"updated {updated}</text></svg>",
+              svg,
+              count=1,
+          )
+
+          if date_matches != 1 or count_matches != 1:
+              raise RuntimeError("Could not find the expected contribution highlight in city-3d.svg.")
+
+          with open(path, "w", encoding="utf-8") as file:
+              file.write(svg)
+
+          print(f"Updated peak day: {date_label} ({count} contributions)")
+          PY
+
+      - name: Commit updated contribution highlight
+        run: |
+          if git diff --quiet -- profile/city-3d.svg; then
+            echo "Contribution highlight is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/city-3d.svg
+          git commit -m "chore: refresh contribution highlight"
+          git push
