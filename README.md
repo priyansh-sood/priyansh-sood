@@ -23,8 +23,17 @@
   <a href="https://github.com/priyansh-sood/next_word_predictor_using_LSTM"><img src="assets/project-4.svg?v=20261228" width="49%" alt="LSTM Next-Word Predictor — next-word prediction with an LSTM network." /></a>
 </p>
 
+### Tech stack & tools
+
 <p align="center">
-  <img src="assets/tools.svg?v=20261228" width="100%" alt="Technologies and tools: Python, C++, LLM APIs, LangChain, LangGraph, RAG, FastAPI, PyTorch, Git and GitHub." />
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,fastapi,git,github,vscode&perline=8" alt="Python, C++, PyTorch, TensorFlow, FastAPI, Git, GitHub and VS Code" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-222222?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge" alt="Retrieval-Augmented Generation" />
+  <img src="https://img.shields.io/badge/Transformers-FCC624?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers and Hugging Face" />
 </p>
 
 ### What I'm exploring
@@ -32,7 +41,8 @@
 - **Generative AI:** LLM applications, prompt design, structured outputs and model integration.
 - **Agentic AI:** tool use, workflows, orchestration and reliable multi-step agents.
 - **LLM engineering:** Retrieval-Augmented Generation (RAG), embeddings, semantic search and evaluation.
-- **Software foundations:** Python, C++, APIs, backend development and DSA.
+- **DSA & problem solving:** Strengthening data structures, algorithms, complexity analysis and coding problem-solving in C++.
+- **Software foundations:** Python, C++, APIs, backend development and Git.
 
 ### Featured work
 
@@ -45,7 +55,7 @@
 
 ### Current focus
 
-Building **ReelForge AI** and learning how to turn LLM capabilities into useful, dependable agentic applications.
+Building **ReelForge AI**, exploring dependable agentic workflows, and consistently improving my DSA and problem-solving fundamentals.
 
 <p align="center">
   <img src="profile/city-3d.svg" width="100%" alt="Contribution activity visualisation" />
