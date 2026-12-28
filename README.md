@@ -29,7 +29,6 @@
   <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,fastapi,git,github,vscode&perline=8" alt="Python, C++, PyTorch, TensorFlow, FastAPI, Git, GitHub and VS Code" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-222222?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge" alt="Retrieval-Augmented Generation" />
